@@ -5,7 +5,16 @@ import 'package:get/get.dart';
 import 'package:jwt_decoder/jwt_decoder.dart';
 
 class DjangoAPI extends GetConnect {
-  final serverBaseUrl = 'http://127.0.0.1:8000';
+  // TODO: Replace with your actual production backend URL
+  final serverBaseUrl = 'https://api.example.com';
+  // For robust production deployment, consider using environment variables
+  // or a build-time configuration to set the serverBaseUrl,
+  // rather than hardcoding it. For example, using flutter_dotenv:
+  //
+  // 1. Add flutter_dotenv to pubspec.yaml
+  // 2. Create a .env file: API_BASE_URL=https://api.example.com
+  // 3. Load in main.dart: await dotenv.load(fileName: ".env");
+  // 4. Use in api.dart: final serverBaseUrl = dotenv.env['API_BASE_URL'] ?? 'https://default.example.com';
   StorageService storageService = Get.find();
 
   Future<void> refreshTokens() async {
