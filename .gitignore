@@ -1,1 +1,6 @@
 /env
+
+# Python virtual environments
+backend/venv/
+backend/backend/venv/
+backend/backend/backend/venv/

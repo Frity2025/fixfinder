@@ -3,11 +3,32 @@
 FixFinder is a web application designed to connect technicians with customers, providing a streamlined platform for finding and booking reliable technician services. This README provides an in-depth explanation of how the application works, including its key features, installation instructions, and usage guidelines.
 
 ## Table of Contents
+- [Project Structure](#project-structure)
+- [Getting Started](#getting-started)
 - [Features](#features)
-- [Installation](#installation)
+- [Installation](#installation) - *See [Getting Started](#getting-started)*
 - [Usage](#usage)
 - [Contributing](#contributing)
 - [License](#license)
+
+## Project Structure
+
+This project is a full-stack application composed of two main parts:
+
+-   **Backend:** A Django-based application that provides the API, handles business logic, user authentication, database interactions, and real-time chat functionality.
+-   **Frontend:** A Flutter-based application that provides the user interface for web browsers.
+
+Each part has its own specific setup and dependencies, detailed in their respective README files.
+
+## Getting Started
+
+To get the FixFinder application up and running, you will need to set up both the backend and the frontend components.
+
+-   **Backend Setup:**
+    For detailed instructions on how to set up the Django backend, please refer to the [backend/README.md](backend/README.md). This includes setting up the environment, installing dependencies, configuring the database, and running the development server.
+
+-   **Frontend Setup:**
+    For detailed instructions on how to set up the Flutter frontend, please refer to the [frontend/README.md](frontend/README.md). This includes installing Flutter, setting up dependencies, and running the frontend application.
 
 ## Features
 - **Technician Search**: Customers can search for qualified technicians based on location, expertise, and ratings. Detailed technician profiles provide information on experience, availability, and reviews, assisting customers in making informed decisions.
@@ -21,22 +42,15 @@ FixFinder is a web application designed to connect technicians with customers, p
 - **Admin Dashboard**: An administrative dashboard is available to manage users, technicians, and monitor system activities. It provides functionalities for user and technician verification, content moderation, and generating reports.
 
 ## Installation
-### Pre-Requisites
+For detailed installation and setup instructions, please see the [Getting Started](#getting-started) section above, which will guide you to the specific README files for the backend and frontend.
+
+The general prerequisites are:
 1. [Python version 3 or higher](https://www.python.org/downloads/)
 2. [Django version 4.2 or higher](https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=&cad=rja&uact=8&ved=2ahUKEwj3qOjd4IuAAxXiQ0EAHUJADVUQFnoECBcQAQ&url=https%3A%2F%2Fdocs.djangoproject.com%2Fen%2F4.2%2Ftopics%2Finstall%2F&usg=AOvVaw1qEQ6UM0hycn1frbGP1Qr8&opi=89978449)
 3. [MySQL Verison 8.0.0 or higher](https://dev.mysql.com/downloads/installer/)
 4. [Flutter Version 3.0 or higher](https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=&cad=rja&uact=8&ved=2ahUKEwiDvI-R4YuAAxWGWUEAHYXoCAcQFnoECB4QAQ&url=https%3A%2F%2Fdocs.flutter.dev%2Fget-started%2Finstall&usg=AOvVaw0_DysGRxe6bHMb0c8Whvun&opi=89978449)
 
-### Instructions
-1. Clone the repository: `git clone https://github.com/Arnie1x/fixconnect.git`
-2. Create a Django Virtual Environment for a local server `virtualenv env`
-3. Install the necessary Django dependencies: `pip install -r requirements.txt`
-4. run `flutter clean` and `flutter fix` in order to set up Flutter and Dart properly in case of any errors. This ensures project compatibility with your project and flutter
-5. Set up the database and configure the connection details in the application's configuration file `.env`.
-6. Start the Django server: `python manage.py runserver`
-7. Check the `api.dart` file and ensure the Django server's URL matches the one that is on your terminal
-8. Run the Flutter Project and pick the browser you will use e.g. Chrome, Firefox `flutter run -d chrome`
-9. Access the application in your web browser at `http://localhost:3000`.
+The old detailed instructions have been moved to the respective `backend/README.md` and `frontend/README.md` files.
 
 ## Usage
 1. Register as a customer or technician through the provided registration form.
